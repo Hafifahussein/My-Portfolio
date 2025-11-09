@@ -1,212 +1,373 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Portfolio —Hafifa</title>
-  <meta name="description" content="Responsive portfolio of Hafifa — projects, skills, and contact." />
-  <!-- Link to separated CSS file -->
-  <link rel="stylesheet" href="index.css" />
-  <!-- Optional: Google font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafifa Hussein | Full-Stack Software Engineer</title>
+    <meta name="description" content="Full-Stack Software Engineer specializing in React, JavaScript, and Python with experience in building scalable web applications.">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-  <header role="banner">
-    <div class="container nav" aria-label="Main navigation">
-      <a href="#home" class="brand" aria-label="Home">
-        <span class="brand__logo" aria-hidden="true"></span>
-        <span>Hafifa</span>
-      </a>
+    <canvas class="bg-canvas"></canvas>
 
-      <nav class="nav__links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="actions">
-        <button id="themeToggle" class="btn btn--ghost" aria-pressed="false" aria-label="Toggle theme">🌓</button>
-        <a href="#contact" class="btn btn--primary">Hire Me</a>
-        <button id="menuBtn" class="hamburger" aria-label="Menu" aria-expanded="false">☰</button>
-      </div>
-    </div>
-  </header>
-
-  <main id="home">
-    <!-- Hero -->
-    <section class="container hero">
-      <div>
-        <span class="pill">👋 Hi, I'm <strong>Hafifa</strong></span>
-        <h1>Front-End Developer crafting clean, accessible & responsive web experiences.</h1>
-        <p>I build fast, modern interfaces with HTML, CSS, and JavaScript. I care about performance, UX, and pixel-perfect details.</p>
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="#projects">View Projects</a>
-          <a class="btn" href="#contact">Let's Talk</a>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">HH</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="cta-btn">Let's Talk</a>
         </div>
-      </div>
+    </nav>
 
-      <div class="hero__photo reveal" aria-hidden="true">
-        <img src="haf.jpeg" alt="Decorative hero image" />
-      </div>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-tag">👋 Available for Freelance & Remote Work</div>
+            <h1>
+                Hi, I'm <span class="gradient-text">Hafifa Hussein</span><br>
+                Full-Stack Engineer
+            </h1>
+            <p>
+                Crafting elegant, scalable web applications with React, JavaScript, and Python. 
+                Specializing in frontend excellence and exceptional user experiences.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work →</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-wrapper">
+                <img src="haf.jpeg" alt="Hafifa Hussein">
+            </div>
+        </div>
     </section>
+<!-- 
+    <section id="about">
+        <div class="section-header fade-in">
+            <div class="section-label">ABOUT ME</div>
+            <h2>My Journey</h2>
+            <p class="section-description">
+                6+ months of professional experience building modern web applications
+            </p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    I'm a passionate full-stack engineer with intensive training from Moringa School. 
+                    I specialize in frontend development, focusing on crafting robust and scalable web 
+                    applications with elegant design and exceptional user experience.
+                </p>
+                <p>
+                    My high learning velocity allows me to quickly adopt new tools and frameworks to 
+                    build modern, responsive interfaces. I'm driven to apply my skills in frontend 
+                    design and development to create innovative, user-focused solutions.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight">
+                        <span class="highlight-icon">🎓</span>
+                        <div>
+                            <h4>Moringa School</h4>
+                            <p>Full-Stack Development</p>
+                        </div>
+                    </div>
+                    <div class="highlight">
+                        <span class="highlight-icon">💼</span>
+                        <div>
+                            <h4>6+ Months</h4>
+                            <p>Professional Experience</p>
+                        </div>
+                    </div>
+                    <div class="highlight">
+                        <span class="highlight-icon">🚀</span>
+                        <div>
+                            <h4>Fast Learner</h4>
+                            <p>Quick to adapt new technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
 
-    <!-- About -->
-    <section id="about" class="container">
-      <div class="section__head">
-        <h2>About</h2>
-        <p>Short intro & highlights</p>
-      </div>
-
-      <div class="about">
-        <div class="about__card reveal">
-          <p>
-            I'm a developer focused on building delightful, performant websites. I love turning designs into accessible,
-            production-ready interfaces and shipping features that users love.
-          </p>
-          <div class="about__list" aria-label="Highlights">
-            <span class="badge">⚡ Fast & Responsive</span>
-            <span class="badge">♿ Accessible</span>
-            <span class="badge">🧩 Reusable Components</span>
-            <span class="badge">🧪 Tested & Maintainable</span>
-          </div>
+    <section id="projects">
+        <div class="section-header fade-in">
+            <div class="section-label">PORTFOLIO</div>
+            <h2>Featured Projects</h2>
+            <p class="section-description">
+                A selection of my recent work showcasing full-stack development, 
+                modern UI/UX, and scalable architectures
+            </p>
         </div>
 
-        <div class="about__card reveal">
-          <h3 style="margin-top:0">Quick Facts</h3>
-          <ul>
-            <li>Location: Nairobi, KE</li>
-            <li>Experience: 6 month (update)</li>
-            <li>Looking for: Front-End / Full-Stack roles</li>
-            <li>Open to freelance & remote work</li>
-          </ul>
+        <div class="projects-grid">
+            <div class="project-card fade-in">
+                <img src="assets/moringa.jpeg" alt="Moringa School Daily.dev" class="project-image">
+                <div class="project-content">
+                    <h3 class="project-title">Moringa School Daily.dev</h3>
+                    <p class="project-description">
+                        Comprehensive admin dashboard with real-time analytics, user management, 
+                        and content moderation. Led development as Scrum Master.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Redux</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Flask</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://moringa-school-daily-dev.vercel.app/" class="project-link link-primary" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Hafifahussein/moringaSchoolDaily.dev" class="project-link link-secondary" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <img src="assets/ticket2.jpg" alt="Event Management System" class="project-image">
+                <div class="project-content">
+                    <h3 class="project-title">Event Management System</h3>
+                    <p class="project-description">
+                        Full-featured event platform with admin dashboard, event discovery, 
+                        authentication, and M-Pesa payment integration.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Context API</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Axios</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Hafifahussein/Event-management-system/tree/main" class="project-link link-primary" target="_blank">View Project</a>
+                        <a href="https://github.com/Hafifahussein/Event-management-system/tree/main" class="project-link link-secondary" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <img src="assets/shopping.jpg" alt="HBS Bazaar" class="project-image">
+                <div class="project-content">
+                    <h3 class="project-title">HBS Bazaar E-Commerce</h3>
+                    <p class="project-description">
+                        React-based e-commerce platform with full CRUD operations, 
+                        shopping cart, and hybrid data management.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">REST API</span>
+                        <span class="tag">LocalStorage</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://hbs-bazaar.vercel.app/" class="project-link link-primary" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Hafifahussein/HBS_Bazaar" class="project-link link-secondary" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <img src="assets/netflix.jpg" alt="Netflix Clone" class="project-image">
+                <div class="project-content">
+                    <h3 class="project-title">Netflix-Style Streaming</h3>
+                    <p class="project-description">
+                        Fully responsive streaming interface with dynamic carousels, 
+                        modal windows, and genre-based browsing.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://netflix-ashy-xi.vercel.app/" class="project-link link-primary" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Hafifahussein/Netflix" class="project-link link-secondary" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <img src="assets/ludo2.jpg" alt="Ludo Game" class="project-image">
+                <div class="project-content">
+                    <h3 class="project-title">Ludo Game</h3>
+                    <p class="project-description">
+                        Full-featured Ludo board game with complete game mechanics, 
+                        player statistics tracking, and SQLite database integration.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">PyGame</span>
+                        <span class="tag">SQLite</span>
+                        <span class="tag">OOP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Hafifahussein/Ludo" class="project-link link-primary" target="_blank">View Project</a>
+                        <a href="https://github.com/Hafifahussein/Ludo" class="project-link link-secondary" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <img src="assets/address.jpg" alt="AddressBook" class="project-image">
+                <div class="project-content">
+                    <h3 class="project-title">AddressBook App</h3>
+                    <p class="project-description">
+                        Comprehensive single-page application with contact manager, 
+                        travel memory tracker, and dynamic To-Do List with localStorage.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">OOP</span>
+                        <span class="tag">LocalStorage</span>
+                        <span class="tag">Testing</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://addressbook-psi.vercel.app/" class="project-link link-primary" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Hafifahussein/Addressbook" class="project-link link-secondary" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="container">
-      <div class="section__head">
-        <h2>Projects</h2>
-        <p>Selected work</p>
-      </div>
-
-      <div class="grid">
-        <!-- Project Card 1 -->
-        <article class="card reveal">
-          <img class="card__img" src="data:image/jpeg;base64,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" alt="Project screenshot" />
-          <div class="card__body">
-            <h3 class="card__title">Ludo Game (Web)</h3>
-            <p class="card__text">A browser-based Ludo with smooth animations, multiplayer logic, and local storage saves.</p>
-          </div>
-          <div class="card__footer">
-            <span class="chip">HTML • CSS • JS</span>
-            <span>
-              <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Live</a>
-              <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
-            </span>
-          </div>
-        </article>
-
-        <!-- Project Card 2 -->
-        <article class="card reveal">
-          <img class="card__img" src="https://picsum.photos/800/450?random=2z" alt="Project screenshot" />
-          <div class="card__body">
-            <h3 class="card__title">AddressBook App</h3>
-            <p class="card__text">Manage contacts, mark favorites, search, and persist data with localStorage.</p>
-          </div>
-          <div class="card__footer">
-            <span class="chip">JavaScript</span>
-            <span>
-              <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Live</a>
-              <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
-            </span>
-          </div>
-        </article>
-
-        <!-- Project Card 3 -->
-        <article class="card reveal">
-          <img class="card__img" src="https://picsum.photos/800/450?random=4" alt="Project screenshot" />
-          <div class="card__body">
-            <h3 class="card__title">Portfolio Template</h3>
-            <p class="card__text">A fast, accessible portfolio template with theme toggle and scroll animations.</p>
-          </div>
-          <div class="card__footer">
-            <span class="chip">HTML • CSS</span>
-            <span>
-              <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Live</a>
-              <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
-            </span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="container">
-      <div class="section__head">
-        <h2>Skills</h2>
-        <p>Tools I use</p>
-      </div>
-
-      <div class="skills reveal" aria-label="Skill list">
-        <span class="badge">HTML5</span>
-        <span class="badge">CSS3</span>
-        <span class="badge">JavaScript</span>
-        <span class="badge">Responsive Design</span>
-        <span class="badge">Accessibility (a11y)</span>
-        <span class="badge">Git & GitHub</span>
-        <span class="badge">Figma to Code</span>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="container">
-      <div class="section__head">
-        <h2>Contact</h2>
-        <p>Let's build something</p>
-      </div>
-
-      <div class="contact">
-        <form id="contactForm" class="reveal" novalidate>
-          <div class="field">
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" placeholder="Your name" required />
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" placeholder="you@example.com" required />
-          </div>
-          <div class="field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
-          </div>
-          <button class="btn btn--primary" type="submit">Send Message</button>
-          <p class="meta" id="formMeta" role="status" aria-live="polite"></p>
-        </form>
-
-        <div class="about__card reveal">
-          <h3 style="margin-top:0">Find me</h3>
-          <p class="meta">Prefer email? <a href="mailto:you@example.com">you@example.com</a></p>
-          <div class="skills" aria-label="Social links">
-            <a class="btn btn--ghost" href="https://github.com/YourUser" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn--ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn btn--ghost" href="#">Twitter/X</a>
-          </div>
+    <section id="skills">
+        <div class="section-header fade-in">
+            <div class="section-label">EXPERTISE</div>
+            <h2>Skills & Technologies</h2>
+            <p class="section-description">
+                Modern tools and technologies I use to build exceptional digital experiences
+            </p>
         </div>
-      </div>
+
+        <div class="skills-grid">
+            <div class="skill-card fade-in">
+                <div class="skill-icon">💻</div>
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Redux</span>
+                    <span class="skill-tag">JavaScript ES6+</span>
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">Responsive Design</span>
+                </div>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">⚙️</div>
+                <h3>Backend Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Flask</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">SQLite</span>
+                    <span class="skill-tag">OOP</span>
+                </div>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">🛠️</div>
+                <h3>Tools & Workflow</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">npm</span>
+                    <span class="skill-tag">Vite</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Vercel</span>
+                    <span class="skill-tag">Agile/Scrum</span>
+                </div>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">🎨</div>
+                <h3>Design & UX</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Accessibility</span>
+                </div>
+            </div>
+        </div>
     </section>
-  </main>
 
-  <footer>
-    <div class="container">
-      <small>© <span id="year"></span> Hafifa. Built with HTML • CSS • JS.</small>
-    </div>
-  </footer>
+    <section id="contact">
+        <div class="section-header fade-in">
+            <div class="section-label">GET IN TOUCH</div>
+            <h2>Let's Work Together</h2>
+            <p class="section-description">
+                Have a project in mind? Let's create something amazing together
+            </p>
+        </div>
 
-  <!-- Link to separated JS file -->
-  <script src="script.js"></script>
+        <div class="contact-container">
+            <div class="contact-info fade-in">
+                <h3>Contact Information</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <div class="contact-label">Email</div>
+                        <a href="mailto:hafifahussein5@gmail.com" class="contact-link">hafifahussein5@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div>
+                        <div class="contact-label">Phone</div>
+                        <a href="tel:0723001142" class="contact-link">0723 001 142</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <div class="contact-label">Location</div>
+                        <span class="contact-text">Nairobi, Kenya</span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <h4>Connect With Me</h4>
+                    <div class="social-buttons">
+                        <a href="https://github.com/Hafifahussein" class="btn btn-secondary" target="_blank">GitHub</a>
+                        <a href="#" class="btn btn-secondary" target="_blank">LinkedIn</a>
+                        <a href="#" class="btn btn-secondary" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form fade-in">
+                <h3>Send Me a Message</h3>
+                <form id="contactForm" action="https://formspree.io/f/myzlgdjz" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        Send Message
+                    </button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Hafifa Hussein. Built with passion and modern web technologies.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
