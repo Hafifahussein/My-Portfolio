@@ -1,7 +1,48 @@
+// Theme Toggle Functionality
+class ThemeToggle {
+  constructor() {
+    this.themeToggle = document.getElementById('themeToggle')
+    this.themeIcon = this.themeToggle.querySelector('.theme-icon')
+    this.currentTheme = localStorage.getItem('theme') || 'light'
+    this.init()
+  }
+
+  init() {
+    // Set initial theme
+    this.setTheme(this.currentTheme)
+
+    // Add click event listener
+    this.themeToggle.addEventListener('click', () => {
+      this.toggleTheme()
+    })
+  }
+
+  toggleTheme() {
+    this.currentTheme = this.currentTheme === 'light' ? 'dark' : 'light'
+    this.setTheme(this.currentTheme)
+    localStorage.setItem('theme', this.currentTheme)
+  }
+
+  setTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme)
+
+    // Update icon
+    if (theme === 'dark') {
+      this.themeIcon.textContent = '☀️'
+      this.themeToggle.setAttribute('aria-label', 'Switch to light theme')
+    } else {
+      this.themeIcon.textContent = '🌙'
+      this.themeToggle.setAttribute('aria-label', 'Switch to dark theme')
+    }
+  }
+}
+
 // Animated Background
 class ParticleBackground {
   constructor() {
     this.canvas = document.querySelector('.bg-canvas')
+    if (!this.canvas) return
+
     this.ctx = this.canvas.getContext('2d')
     this.particles = []
     this.init()
@@ -175,6 +216,7 @@ class SmoothScroll {
 
 // Initialize everything when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
+  new ThemeToggle()
   new ParticleBackground()
   new ScrollAnimations()
   new ContactForm()
